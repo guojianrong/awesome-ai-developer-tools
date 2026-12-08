@@ -365,6 +365,7 @@ The goal is to keep a practical, developer-focused collection rather than an ind
 ## Payments, Billing & Monetization APIs
 
 - **[Braintree](https://www.braintreepayments.com/)** — Paypal's take on API-first payments.
+- **[IMBA Wallet Agent API](https://api-docs.imbawallet.com/agent)** — Ed25519-signed prepaid spend-only REST API, OpenAPI 3.0.3, and hosted MCP servers for AI agents to issue virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 - **[Increase](https://increase.com/)** — Bare-metal banking APIs.
 - **[LemonSqueezy](https://www.lemonsqueezy.com/)** — SaaS payments - covers more countries and takes care of VAT Tax.
 - **[OpenMeter](https://openmeter.io/)** — Open-source usage metering for billing and chargeback.
