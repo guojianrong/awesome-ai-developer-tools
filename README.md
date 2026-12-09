@@ -5,7 +5,7 @@
 This repository is based on the current tool dataset maintained for [DAOBT](https://daobt.com/).
 The goal is to keep a practical, developer-focused collection rather than an indiscriminate list of every AI product.
 
-**Current dataset: 292 tools.**
+**Current dataset: 293 tools.**
 
 ## Contents
 
@@ -61,6 +61,7 @@ The goal is to keep a practical, developer-focused collection rather than an ind
 - **[Kilo Code](https://kilocode.ai)** — Fast, open-source AI coding agent for VS Code and JetBrains.
 - **[Mastra](https://mastra.ai)** — Build AI agents with a modern TypeScript stack.
 - **[OpenHands](https://all-hands.dev/)** — an open-source Devin alternative.
+- **[ProPR](https://propr.dev/)** — Self-hosted coding-agent orchestration that runs GitHub issues in parallel, isolates each task in a Docker container and Git worktree, and opens pull requests for review.
 - **[Qodo](https://www.qodo.ai/)** — Focusing on confident code generation (focused on testing well).
 - **[Replit AI](http://repl.it/)** — Replit's code IDE using AI (has also a free limited plan).
 - **[Supermaven](https://supermaven.com/)** — Heard really good things, especially around speed and context length.
