@@ -323,6 +323,7 @@ The goal is to keep a practical, developer-focused collection rather than an ind
 
 ## Monitoring, Observability & AI Infrastructure
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** — MIT-licensed, self-hosted AI API gateway in Go (Kratos) and React, with OpenAI- and Anthropic-compatible endpoints, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
 - **[Airbrake](https://airbrake.io)** — Error monitoring in production.
 - **[Anteon](https://getanteon.com/)** — Kubernetes monitoring and performance testing - available on CLI, self-hosted, and cloud.
 - **[Better Stack](https://betterstack.com/)** — Uptime monitoring, incident management, and status pages.
