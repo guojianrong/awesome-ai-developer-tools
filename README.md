@@ -296,6 +296,7 @@ The goal is to keep a practical, developer-focused collection rather than an ind
 - **[Flatfile](https://flatfile.com/)** — Programmatically import data from files so it's API-ready.
 - **[ImageKit](https://imagekit.io/)** — Automate image optimization, transformation, and delivery.
 - **[imgix](https://www.imgix.com/)** — Transforms, optimizes, and cache images.
+- **[MartLLM](https://martllm.com/)** — Media generation API with an MCP server: product shot or prompt in, product images and five-second clips out, with a cost quote before each call.
 - **[Mux](https://mux.com/)** — APIs to upload, manage, and stream video.
 - **[Pintura](https://pqina.nl/pintura)** — A fully configurable JavaScript image editor SDK.
 
