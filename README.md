@@ -344,6 +344,7 @@ The goal is to keep a practical, developer-focused collection rather than an ind
 - **[Respan](https://respan.ai/)** — Full-stack AI engineering platform to trace agent workflows in production, evaluate output quality with custom graders, iterate on prompts without code changes, and route across 250+ models through one gateway. Formerly Keywords AI.
 - **[Rollbar](https://rollbar.com/)** — Reports errors in production.
 - **[Sentry](https://sentry.io/)** — Application monitoring for bugs and performance.
+- **[NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations)** — Connectors that measure AI responses and support human-review workflows and verifiable evidence export.
 
 ## Packages, Documents & PDF APIs
 
